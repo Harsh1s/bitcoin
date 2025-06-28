@@ -9,10 +9,11 @@ struct Case {
     std::uint32_t seed;
 };
 
-constexpr std::array<Case, 0> kCases = {{
+constexpr Case kCases[] = {
     {"2025-06-13", 929634u},
+    {"2025-06-28", 929634u},
 };
 
-constexpr std::size_t case_count() { return kCases.size(); }
+constexpr std::size_t case_count() { return sizeof(kCases) / sizeof(kCases[0]); }
 
 }  // namespace harsh1s_yearlong
