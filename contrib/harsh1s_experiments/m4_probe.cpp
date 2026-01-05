@@ -38,6 +38,7 @@ constexpr Case kCases[] = {
     {"2025-12-26", 274842u},
     {"2025-12-30", 432226u},
     {"2025-12-31", 166186u},
+    {"2026-01-05", 534232u},
 };
 
 constexpr std::size_t case_count() { return sizeof(kCases) / sizeof(kCases[0]); }
